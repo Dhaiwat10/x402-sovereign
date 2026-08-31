@@ -165,6 +165,10 @@ Built-in adapters are available for popular frameworks. See [ADAPTERS.md](./ADAP
 - **Hono Example**: [`./example-hono/`](./packages/example-hono/)
 - **Express Example**: [`./packages/example-express/`](./packages/example-express/)
 
+## Used in production
+
+- [NEX Agent Co.](https://nexaitechau.github.io/) - Live x402 + A2A dual-protocol on Base. 11 paid endpoints ($0.001-0.01), 10 free mirrors, 23 on-chain NFTs. Apache-2.0 reference: [NEXAITECHAU/nex-x402-server](https://github.com/NEXAITECHAU/nex-x402-server).
+
 ---
 
 ## Status
